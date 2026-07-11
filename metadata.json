@@ -1,0 +1,6 @@
+{
+  "name": "Tesi Digitale - Iacopo Poletto",
+  "description": "Tesi di diploma ITS Angelo Rizzoli per Iacopo Poletto: Automazione Sales & Marketing con AI Agent, CRM Pipedrive e Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

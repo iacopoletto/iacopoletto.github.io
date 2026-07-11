@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tesi Digitale - Iacopo Poletto</title>
+    <meta name="description" content="Tesi Digitale di Iacopo Poletto - ITS Digital Marketing Data Specialist. Scopri i progetti sull'automazione dei processi con AI Agent e CRM." />
+    <meta property="og:title" content="Tesi Digitale - Iacopo Poletto" />
+    <meta property="og:description" content="Automazione dei processi di Sales & Marketing con AI Agent e CRM" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      // Fix sandboxed iframe environments where extensions or platform scripts
+      // try to modify window.fetch which is read-only (getter-only) by default.
+      try {
+        let _fetch = window.fetch;
+        Object.defineProperty(window, 'fetch', {
+          get() { return _fetch; },
+          set(val) { _fetch = val; },
+          configurable: true,
+          enumerable: true
+        });
+      } catch (e) {
+        // Silently catch
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

@@ -1,0 +1,402 @@
+49:export const chaptersData: Chapter[] = [
+50-  {
+51-    id: 1,
+52-    title: "01 - Introduzione e presentazione dello studente",
+53-    icon: User,
+54-    summary:
+55-      "Benvenuti nella tesi digitale avanzata. Questa sezione introduce la mia figura professionale come Digital Marketing Data Specialist diplomando presso l'ITS Academy Angelo Rizzoli. Il mio percorso formativo combina una solida preparazione analitica e marketing con lo sviluppo di architetture low-code/no-code automatizzate, superando la divisione storica tra comparto creativo e comparto IT.",
+56-    subsections: [
+57-      {
+58-        title: "Presentazione personale",
+59-        content:
+60-          "Mi chiamo Iacopo Poletto e provengo da Monza. Il mio percorso formativo ha preso avvio presso l'Istituto Salesiano di Sesto San Giovanni, dove ho conseguito il diploma con indirizzo informatico. Quegli anni hanno rappresentato le fondamenta su cui ho costruito la mia sensibilità tecnica: la logica dei sistemi, la struttura del codice e il ragionamento per processi sono diventati strumenti del mio modo di affrontare i problemi, ben prima di conoscere termini come «automazione» o «AI Agent».\nDopo il diploma, ero profondamente affascinato dalle dinamiche della comunicazione online e sentivo l'esigenza di capirne a fondo i meccanismi \"dietro le quinte\". Da questa curiosità è nata la scelta dell'ITS Academy Angelo Rizzoli di Milano e del corso in Digital Marketing Data Specialist. Avevo una convinzione precisa: il mio futuro non era né nella pura programmazione né nel marketing tradizionale, ma in quello spazio ibrido in cui la tecnologia diventa una leva strategica. Cercavo un percorso che mi insegnasse a ragionare su un doppio binario: comprendere il funzionamento tecnico di un sistema e, parallelamente, capire come trasformarlo in valore reale per il business.\nOggi mi definisco proprio così: un professionista ibrido, che mette la vocazione tecnica al servizio della strategia. Non mi interessa scrivere codice fine a sé stesso, né lanciare campagne senza dominare l'infrastruttura che le sostiene. La mia vera passione è il punto di contatto tra questi due mondi. È quel momento esatto in cui un'automazione risolve un collo di bottiglia operativo, in cui un dato ben strutturato permette a un team commerciale di performare meglio, o in cui l'Intelligenza Artificiale smette di essere un concetto astratto per diventare uno strumento di crescita concreto nelle mani di una PMI italiana.",
+61-        technicalDetails: [],
+62-      },
+63-      {
+64-        title: "Obiettivo e struttura della tesi",
+65-        content:
+66-          "La presente tesi documenta il percorso svolto durante i cinque mesi di stage presso InCodice, una realtà di consulenza IT con sede a Desio (MB), specializzata in soluzioni di intelligenza artificiale, integrazioni di sistema e Industry 4.0 per le piccole e medie imprese italiane. Il lavoro si concentra su due progetti di automazione sviluppati durante il periodo di stage, entrambi finalizzati a ridurre l'intervento manuale nei processi di Sales e Marketing attraverso l'impiego combinato di strumenti di AI e orchestrazione no-code/low-code.\nIl primo progetto riguarda l'automazione dell'arricchimento dei dati aziendali all'interno del CRM Pipedrive: a partire dal sito web e dal nome di un'organizzazione, un AI Agent Zapier naviga il sito, estrae informazioni strutturate e le restituisce sotto forma di oggetto JSON, che uno script JavaScript normalizza e mappa sui campi custom del CRM. Il secondo progetto affronta il problema dell'outreach B2B: a partire da una lista di aziende target, il flusso sfrutta le API di Surfe per identificare i responsabili Sales e Marketing, quindi utilizza Google Gemini per generare email di contatto altamente personalizzate, salvate come bozze per la revisione finale da parte del commerciale.\nL'obiettivo di questa tesi non è soltanto descrittivo: vuole dimostrare come strumenti oggi accessibili anche a realtà di piccole dimensioni possano trasformare processi ad alto costo operativo in flussi intelligenti, scalabili e misurabili. In un contesto in cui le PMI italiane faticano ancora ad adottare soluzioni digitali avanzate, esperienze come quella descritta in queste pagine rappresentano un modello praticabile e replicabile.",
+67-        technicalDetails: [],
+68-      },
+69-      {
+70-        title: "Il contesto tecnologico: automazione, AI e CRM nel 2025-26",
+71-        content:
+72-          "Negli ultimi anni, l'intersezione tra intelligenza artificiale e automazione dei processi aziendali ha smesso di essere un territorio esclusivo delle grandi corporation tecnologiche. Piattaforme come Zapier, Make (ex Integromat) e n8n hanno democratizzato l'accesso all'orchestrazione di flussi complessi, rendendo possibile la costruzione di automazioni sofisticate senza necessariamente disporre di un team di sviluppo dedicato. Parallelamente, l'emergere di modelli linguistici di grandi dimensioni — dai sistemi GPT di OpenAI a Gemini di Google — ha introdotto una nuova categoria di strumenti: gli AI Agent, sistemi capaci di ragionare su un obiettivo, selezionare gli strumenti appropriati e agire autonomamente per raggiungere un risultato.\nIn questo scenario, i CRM si trovano al centro di una trasformazione profonda. Tradizionalmente pensati come archivi di contatti e attività commerciali, oggi i CRM più evoluti — tra cui Pipedrive, HubSpot e Salesforce — si stanno integrando sempre più strettamente con flussi automatizzati, API esterne e motori di intelligenza artificiale. Il risultato è un ecosistema in cui i dati non vengono più semplicemente inseriti dall'operatore umano, ma vengono arricchiti, classificati e valorizzati in modo automatico, liberando il team commerciale dalle attività a basso valore aggiunto.\nPer le PMI italiane, questo cambiamento rappresenta tanto un'opportunità quanto una sfida. Da un lato, la disponibilità di strumenti accessibili abbassa significativamente la barriera all'ingresso. Dall'altro, la complessità nell'integrare sistemi eterogenei, nel progettare prompt efficaci per i modelli AI e nel gestire la qualità del dato rimane un ostacolo concreto per realtà con risorse limitate. È precisamente in questo spazio che si inserisce il lavoro descritto in questa tesi.",
+73-        technicalDetails: [],
+74-      },
+75-    ],
+76-  },
+77-  {
+78-    id: 2,
+79-    title: "02 - Il contesto aziendale: InCodice",
+80-    icon: Building2,
+81-    summary:
+82-      "InCodice S.r.l. è una boutique di consulenza IT specializzata in AI, integrazioni di sistema e Industry 4.0 per le PMI italiane. Sviluppa software MES proprietari (Proactor) e connettori industriali (PdSync+). La tesi si è focalizzata sull'applicazione delle medesime filosofie di efficienza e ottimizzazione ingegneristica ai flussi commerciali e lead generation interni dell'azienda.",
+83-    subsections: [
+84-      {
+85-        title: "Chi è InCodice",
+86-        content:
+87-          "InCodice cura l'evoluzione digitale delle PMI, costruendo ponti tra sistemi IoT di fabbrica ed ERP gestionali. Guidata dal CEO Gian Marco Nava, risiede nel cuore produttivo della Brianza (Desio, MB).",
+88-      },
+89-      {
+90-        title: "Allineamento Strategico",
+91-        content:
+92-          "Utilizzare le best practices dello sviluppo software (versione dei flussi, fallback silenti, gestione API granulare) da applicare anche al Marketing & Outreach aziendale.",
+93-      },
+94-    ],
+95-    metrics: [
+96-      { label: "Sede", value: "Desio (MB)" },
+97-      { label: "Specializzazione", value: "Industrial IoT & AI" },
+98-      { label: "CEO Tutor", value: "Gian Marco Nava" },
+99-    ],
+100-  },
+101-  {
+102-    id: 3,
+103-    title: "03 - Lo stage: obiettivi e attività",
+104-    icon: Target,
+105-    summary:
+106-      "Lo stage ha mirato a rivoluzionare i flussi di outbound b2b e lead nurturing. Gli obiettivi cardine consistevano nella standardizzazione delle anagrafiche sul CRM Pipedrive, l'azzeramento della digitazione manuale da parte dei commerciali, e l'integrazione di motori di intelligenza artificiale per l'analisi dei business model aziendali.",
+107-    subsections: [
+108-      {
+109-        title: "Integrazione dei Processi",
+110-        content:
+111-          "Definizione delle metriche chiave di performance (KPI), mappatura del percorso d'acquisto dei clienti business e creazione di pipeline dinamiche di monitoraggio.",
+112-      },
+113-      {
+114-        title: "Obiettivi Quantitativi",
+115-        content:
+116-          "Riduzione dei tempi di inserimento e qualifica anagrafiche dei lead del 75%. Incremento della personalizzazione degli angoli d'attacco mail outbound senza aumentare il carico orario lavorativo.",
+117-      },
+118-    ],
+119-    metrics: [
+120-      { label: "Riduzione Tempi", value: "-75% Manuale" },
+121-      { label: "Targeting", value: "PMI Manifatturiere" },
+122-      { label: "CRM target", value: "Pipedrive custom" },
+123-    ],
+124-  },
+125-  {
+126-    id: 4,
+127-    title: "04 - Progetto 1 — Automazione CRM con AI Agent",
+128-    icon: Bot,
+129-    summary:
+130-      "Il primo grande progetto risolve l'incisivo collo di bottiglia dell'arricchimento anagrafiche sul CRM. Attraverso logiche real-time, l'inserimento di un'azienda innesca un agente intelligente che esaminia la fonte web ed estrae attributi logici accurati.",
+131-    subsections: [
+132-      {
+133-        title: "4.1 Il problema: compilazione manuale campi CRM",
+134-        content:
+135-          "I commerciali di InCodice perdevano ore intere visitando i siti di potenziali clienti per annotare business model, prodotti principali, numero di sedi e focus tecnologico, generando dati disomogenei ed errori formali.",
+136-      },
+137-      {
+138-        title:
+139-          "4.2 La soluzione: trigger Pipedrive + AI Agent Zapier + JavaScript",
+140-        content:
+141-          "Un campo booleano 'Arricchisci [Web AI Start]' = 'Sì' funge da 'Human-in-the-Loop' trigger. Un AI Agent autonomo di Zapier naviga tra le sezioni salienti, le mappa e invia i dati a un nodo JavaScript.",
+142-      },
+143-      {
+144-        title: "4.3 Architettura del flusso e implementazione",
+145-        content:
+146-          "Un nodo protetto 'Code by Zapier' (JavaScript) convalida il JSON restituito dall'AI Agent, esegue pulizia stringhe e calcola l'affinità (CRM Score). Segue l'aggiornamento automatico asincrono di Pipedrive.",
+147-        technicalDetails: [
+148-          "Trigger: Trigger nativo Pipedrive in Zapier (Updated Organization, senza webhook)",
+149-          "Navigazione: AI Agent Zapier con scraping dinamico",
+150-          "Security: Se il sito web risponde con errore, il codice gestisce l'eccezione evitando il blocco della pipeline",
+151-        ],
+152-      },
+153-    ],
+154-  },
+155-  {
+156-    id: 5,
+157-    title: "05 - Progetto 2 — Outreach automatizzato da lista aziende",
+158-    icon: Mail,
+159-    summary:
+160-      "Il secondo impianto copre la fase fredda dell'outbound commerciale. Partendo da domini target, l'automazione raccoglie le cariche chiave in azienda, individua i contatti diretti con affidabilità certificata ed elabora la bozza di contatto.",
+161-    subsections: [
+162-      {
+163-        title: "5.1 Il problema: ricerca manuale contatti sales/marketing",
+164-        content:
+165-          "Identificare il contatto esatto a cui proporre soluzioni industriali InCodice (es. Direttori Operations, responsabili IT o Sales) richiedeva lunghe sessioni di prospezione incrociata LinkedIn-Scrapers.",
+166-      },
+167-      {
+168-        title: "5.2 La soluzione: scraping + Surfe + Gemini + Pipedrive",
+169-        content:
+170-          "Integrazione delle API di Surfe per mappare istantaneamente il dominio dell'azienda e dedurre i contatti LinkedIn validati dei decisori aziendali, caricandoli su Pipedrive.",
+171-      },
+172-      {
+173-        title: "5.3 Architettura del flusso e implementazione",
+174-        content:
+175-          "I dati fluiscono a un prompt strutturato su Google Gemini che genera copy ad alta conversione basandosi sulle note arricchite precedentemente dal Progetto 1.",
+176-      },
+177-      {
+178-        title:
+179-          "5.4 Logica di smistamento: nurturing vs outreach personalizzato",
+180-        content:
+181-          "Un filtro di gating calcola il CRM Score: le aziende ad altissima affinità ricevono la mail personalizzata istantanea salvata in bozza (Draft mail su Pipedrive/Gmail), i lead meno caldi vengono integrati in un workflow asincrono di nurturing informativo.",
+182-        technicalDetails: [
+183-          "Trigger: Webhook Pipedrive (HTTP POST) su creazione Lead/Trattativa",
+          "API utilizzata: Surfe Contacts Search API",
+184-          "Large Language Model: Google Gemini API (Modello Flash per velocità ed efficienza costi)",
+185-          "Gating: Punteggio d'affinità dinamico basato su fit d'impresa",
+186-        ],
+187-      },
+188-    ],
+189-  },
+190-  {
+191-    id: 6,
+192-    title: "06 - Strumenti utilizzati e motivazione delle scelte",
+193-    icon: Wrench,
+194-    summary:
+195-      "L'architettura software è impostata sull'interoperabilità di sistemi enterprise cloud. Ogni tool è stato scelto dopo studi comparati basati su costi di esecuzione, flessibilità delle API REST e robustezza nei picchi di transizioni.",
+196-    subsections: [
+197-      {
+198-        title: "6.1 Pipedrive CRM",
+199-        content:
+200-          "Offre un'interfaccia a pipeline eccellente, webhook stabili integrabili, campi personalizzati e API aperta e strutturata, ideale per progetti di integrazione custom.",
+201-      },
+202-      {
+203-        title: "6.2 Zapier e AI Agent",
+204-        content:
+205-          "Ideale per connettere sistemi diversi rapidamente. I nuovi moduli AI Agent consentono l'interazione in linguaggio naturale per gestire compiti di navigazione web asincroni molto complessi.",
+206-      },
+207-      {
+208-        title: "6.3 API Surfe e Google Gemini",
+209-        content:
+210-          "Surfe connette il patrimonio di informazioni business di LinkedIn con il CRM. Google Gemini agisce come copywriter in tempo reale, traducendo i raw data commerciali in comunicazioni umane empatiche e professionali.",
+211-      },
+212-      {
+213-        title: "6.4 JavaScript",
+214-        content:
+215-          "Utilizzato come collante strategico all'interno dei nodi di codice Zapier per manipolare le risposte API, convalidare i JSON, prevenire bug correlati a campi vuoti e garantire standardizzazione ad alto controllo.",
+216-      },
+217-    ],
+218-  },
+219-  {
+220-    id: 7,
+221-    title: "07 - Competenze acquisite",
+222-    icon: Award,
+223-    summary:
+224-      "Il percorso di tesi e stage ha sancito l'evoluzione di competenze sia verticali sia trasversali, consolidando la figura del Digital Marketing Data Specialist a tutto tondo.",
+225-    subsections: [
+226-      {
+227-        title: "Competenze Tecniche (Hard Skills)",
+228-        content:
+229-          "Configurazione CRM avanzata, sviluppo di stringhe JavaScript in contesti serverless, stesura di prompt complessi e flussi logici (condizionali, cicli, fallbacks API).",
+230-        technicalDetails: [
+231-          "Low-Code Engineering: Scrittura di moduli robusti e sciuri",
+232-          "Data Quality Management: Strategie di deduplica e convalida email",
+233-          "B2B Lead Generation: Outreach multicanale guidato dall'AI",
+234-        ],
+235-      },
+236-      {
+237-        title: "Competenze di Business (Soft Skills)",
+238-        content:
+239-          "Comprensione delle esigenze delle PMI, autonomia operativa in team, problem-solving sistemico e capacità di documentazione tecnica chiara per gli stakeholder d'esame.",
+240-      },
+241-    ],
+242-  },
+243-  {
+244-    id: 8,
+245-    title: "08 - Conclusioni e prospettive future",
+246-    icon: Compass,
+247-    summary:
+248-      "Le automazioni realizzate hanno ridotto drasticamente le ore lavorate a basso valore aggiunto, provando che la sinergia CRM + AI non rimpiazza gli umani, ma ne decuplica il potenziale. Le prospettive vedono lo sviluppo di agenti predittivi autonomi capaci di pianificare campagne multicanale in base al fatturato d'impresa in tempo reale.",
+249-    subsections: [
+250-      {
+251-        title: "Il futuro dell'automazione",
+252-        content:
+253-          "Integrare l'apprendimento continuo (Reinforcement Learning) per ottimizzare autonomamente i prompt di Gemini analizzando i tassi di apertura delle mail.",
+254-      },
+255-      {
+256-        title: "Scalabilità aziendale",
+257-        content:
+258-          "Estendere il modello di arricchimento ad altri reparti, ad esempio per automatizzare l'onboarding di nuovi dipendenti e partner commerciali.",
+259-      },
+260-    ],
+261-  },
+262-  {
+263-    id: 9,
+264-    title: "09 - Bibliografia e sitografia",
+265-    icon: FileText,
+266-    summary:
+267-      "Tutte le fonti e le documentazioni software esaminate per la formulazione della tesi di diploma.",
+268-    subsections: [
+269-      {
+270-        title: "Documenti Scientifici e Manuali",
+271-        content:
+272-          "Manuali tecnici Pipedrive API Developer, Documentazione ufficiale Zapier AI Actions, Guide di Integrazione Gemini API (Google Cloud), Best Practices di Low-Code Automation.",
+273-        technicalDetails: [
+274-          "Pipedrive Developer Portal: https://developers.pipedrive.com",
+275-          "Google GenAI SDK Guide: https://ai.google.dev",
+276-          "Zapier Code Nodes documentation & Node.js V20 runtime specs",
+277-        ],
+278-      },
+279-    ],
+280-  },
+281-];
+282-
+283-export default React.memo(function ThesisChapters() {
+284-  const [selectedChapterId, setSelectedChapterId] = useState<number>(1);
+285-  const [expandedSubSection, setExpandedSubSection] = useState<string | null>(
+286-    null,
+287-  );
+288-  const [isFocusMode, setIsFocusMode] = useState<boolean>(false);
+289-  const [textSizeMultiplier, setTextSizeMultiplier] = useState<number>(1);
+290-  const [typographyMode, setTypographyMode] = useState<string>("medium");
+291-
+292-  const FONT_SIZES = [
+293-    { id: "small", label: "A", multiplier: 0.9, size: "text-[10px]" },
+294-    { id: "medium", label: "A", multiplier: 1, size: "text-xs" },
+295-    { id: "large", label: "A", multiplier: 1.15, size: "text-sm" },
+296-  ];
+297-
+298-  useEffect(() => {
+299-    const handleToggleFocus = (e: any) => {
+300-      if (e.detail && typeof e.detail.active === "boolean") {
+301-        setIsFocusMode(e.detail.active);
+302-      } else {
+303-        setIsFocusMode((prev) => !prev);
+304-      }
+305-    };
+306-    window.addEventListener("toggleFocusMode" as any, handleToggleFocus);
+307-    return () => {
+308-      window.removeEventListener("toggleFocusMode" as any, handleToggleFocus);
+309-    };
+310-  }, []);
+311-
+312-  // Synchronize and broadcast selected chapter and subsection to other parts of the app (e.g., Breadcrumbs)
+313-  useEffect(() => {
+314-    localStorage.setItem(
+315-      "active_thesis_chapter_id",
+316-      selectedChapterId.toString(),
+317-    );
+318-    if (expandedSubSection) {
+319-      localStorage.setItem("active_thesis_subsection", expandedSubSection);
+320-    } else {
+321-      localStorage.removeItem("active_thesis_subsection");
+322-    }
+323-    window.dispatchEvent(
+324-      new CustomEvent("thesisChapterChanged", {
+325-        detail: {
+326-          chapterId: selectedChapterId,
+327-          subSection: expandedSubSection,
+328-        },
+329-      }),
+330-    );
+331-  }, [selectedChapterId, expandedSubSection]);
+332-
+333-  const [progress, setProgress] = useState<Record<number, number>>(() => {
+334-    try {
+335-      const saved = localStorage.getItem("thesis_reading_progress");
+336-      if (saved) {
+337-        return JSON.parse(saved);
+338-      }
+339-    } catch (e) {
+340-      console.error(e);
+341-    }
+342-    return { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0 };
+343-  });
+344-
+345-  // Calculate estimated reading time for a chapter
+346-  const calculateReadingTime = (chap: Chapter) => {
+347-    const subText = chap.subsections
+348-      ? chap.subsections.map((s) => s.content).join("")
+349-      : "";
+350-    const text = chap.summary + "" + subText;
+351-    const words = text.split(/\s+/).length;
+352-    return Math.max(1, Math.ceil(words / 200)); // Average 200 wpm
+353-  };
+354-
+355-  const handleShare = async (chapter: Chapter) => {
+356-    playHapticClick("click");
+357-    const title = `Tesi Digitale - Capitolo ${chapter.id}: ${chapter.title.split("- ").slice(1).join("- ") || chapter.title}`;
+358-    const url = window.location.href;
+359-
+360-    if (navigator.share) {
+361-      try {
+362-        await navigator.share({
+363-          title,
+364-          url,
+365-        });
+366-      } catch (err) {
+367-        console.debug("Share failed:", err);
+368-      }
+369-    } else {
+370-      navigator.clipboard.writeText(`${title}\n${url}`);
+371-      alert("Link copiato negli appunti!");
+372-    }
+373-  };
+374-
+375-  const activeCardRef = useRef<HTMLDivElement>(null);
+376-
+377-  // Automatically track scroll reading progress inside active card
+378-  useEffect(() => {
+379-    const handleScroll = () => {
+380-      if (!activeCardRef.current) return;
+381-      const rect = activeCardRef.current.getBoundingClientRect();
+382-      const viewportHeight = window.innerHeight;
+383-
+384-      const cardHeight = rect.height;
+385-      const cardTop = rect.top;
+386-      const cardBottom = rect.bottom;
+387-
+388-      // Calculate scroll progress percentage based on how much of the card has passed above 20% of viewport
+389-      const readThreshold = viewportHeight * 0.2;
+390-      const scrolledPast = readThreshold - cardTop;
+391-
+392-      let scrollPercent = 0;
+393-      if (scrolledPast > 0) {
+394-        scrollPercent = Math.min(
+395-          100,
+396-          Math.round((scrolledPast / cardHeight) * 100),
+397-        );
+398-      }
+399-      
+400-      // Step the progress by 10% to reduce excessive re-renders and localStorage writes
+401-      let finalPercent = Math.floor(scrollPercent / 10) * 10;
+402-
+403-      // If the bottom of the card is fully visible on the screen, mark as 100% complete
+404-      if (cardBottom < viewportHeight) {
+405-        finalPercent = 100;
+406-      }
+407-
+408-      if (finalPercent > 0) {
+409-        setProgress((prev) => {
+410-          const currentVal = prev[selectedChapterId] || 0;
+411-          if (finalPercent > currentVal) {
+412-            const nextProgress = { ...prev, [selectedChapterId]: finalPercent };
+413-            localStorage.setItem(
+414-              "thesis_reading_progress",
+415-              JSON.stringify(nextProgress),
+416-            );
+417-            window.dispatchEvent(new CustomEvent("thesisProgressUpdated"));
+418-            return nextProgress;
+419-          }
+420-          return prev;
+421-        });
+422-      }
+423-    };
+424-
+425-    window.addEventListener("scroll", handleScroll, { passive: true });
+426-    // Force calculate once
+427-    setTimeout(handleScroll, 100);
+428-
+429-    return () => window.removeEventListener("scroll", handleScroll);
+430-  }, [selectedChapterId]);
+431-
+432-  // When a subsection is expanded, boost progress to at least 45% (showing active interest)
+433-  useEffect(() => {
+434-    if (expandedSubSection) {
+435-      setProgress((prev) => {
+436-        const currentVal = prev[selectedChapterId] || 0;
+437-        const newVal = Math.max(currentVal, 45);
+438-        if (newVal > currentVal) {
+439-          const nextProgress = { ...prev, [selectedChapterId]: newVal };
+440-          localStorage.setItem(
+441-            "thesis_reading_progress",
+442-            JSON.stringify(nextProgress),
+443-          );
+444-          window.dispatchEvent(new CustomEvent("thesisProgressUpdated"));
+445-          return nextProgress;
+446-        }
+447-        return prev;
+448-      });
+449-    }
